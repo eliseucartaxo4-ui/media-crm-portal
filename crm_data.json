@@ -1,0 +1,1376 @@
+{
+  "generated_at": 1797090445,
+  "public_url": "https://eliseucartaxo4-ui.github.io/media-crm-portal/",
+  "totals": {
+    "people_count": 10,
+    "accounts_count": 108,
+    "videos_total": 5056,
+    "views_total": 526486,
+    "youtube_accounts": 47,
+    "tiktok_accounts": 61,
+    "instagram_accounts": 0,
+    "youtube_videos": 1955,
+    "tiktok_videos": 2648,
+    "instagram_videos": 453
+  },
+  "clients": [
+    {
+      "id": 174,
+      "slug": "denis-ryabtsev",
+      "name": "ДЕНИС РЯБЦЕВ",
+      "accounts_count": 69,
+      "videos_total": 4465,
+      "views_total": 416683,
+      "archived_videos": 830,
+      "by_platform": {
+        "youtube": {
+          "accounts": 29,
+          "videos": 1792,
+          "views": 376342
+        },
+        "tiktok": {
+          "accounts": 40,
+          "videos": 2221,
+          "views": 18924
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 452,
+          "views": 21417
+        }
+      },
+      "accounts": [
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Движ",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCYN9iaBt8AKZ52Dscal_adw",
+          "last_published_at": 1796725135,
+          "last_video_url": "https://www.youtube.com/shorts/jALyDrbQ2fE",
+          "videos_count": 110,
+          "views_count": 13328
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Угар",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCjTFfS8_mOlhZcoHTKk1M9g",
+          "last_published_at": 1796725475,
+          "last_video_url": "https://www.youtube.com/shorts/RXW7wmy1G1U",
+          "videos_count": 84,
+          "views_count": 23850
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@emilyowenn197695",
+          "handle": "@emilyowenn197695",
+          "url": "https://www.tiktok.com/@emilyowenn197695",
+          "last_published_at": 1796816794,
+          "last_video_url": "https://www.tiktok.com/@emilyowenn197695/video/7717269263525907734",
+          "videos_count": 81,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@jenniferedwardya65272069",
+          "handle": "@jenniferedwardya65272069",
+          "url": "https://www.tiktok.com/@jenniferedwardya65272069",
+          "last_published_at": 1796816181,
+          "last_video_url": "https://www.tiktok.com/@jenniferedwardya65272069/video/7717266620590181654",
+          "videos_count": 81,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Deniska Moments",
+          "handle": "@den_ryaba_memes",
+          "url": "https://www.youtube.com/@den_ryaba_memes",
+          "last_published_at": 1796596871,
+          "last_video_url": "https://www.youtube.com/shorts/la85hOecrCM",
+          "videos_count": 79,
+          "views_count": 17150
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@alyssajenningsk99556710",
+          "handle": "@alyssajenningsk99556710",
+          "url": "https://www.tiktok.com/@alyssajenningsk99556710",
+          "last_published_at": 1796817879,
+          "last_video_url": "https://www.tiktok.com/@alyssajenningsk99556710/video/7717273946059574550",
+          "videos_count": 78,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Лучшее",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCly8awoC69ZLSRZ3CnYNm_Q",
+          "last_published_at": 1796675704,
+          "last_video_url": "https://www.youtube.com/shorts/z1d1O1IUDIs",
+          "videos_count": 75,
+          "views_count": 13421
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@matthewlyncha9815456",
+          "handle": "@matthewlyncha9815456",
+          "url": "https://www.tiktok.com/@matthewlyncha9815456",
+          "last_published_at": 1796816038,
+          "last_video_url": "https://www.tiktok.com/@matthewlyncha9815456/video/7717266036290030871",
+          "videos_count": 75,
+          "views_count": 1
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ряба Топ",
+          "handle": "@ryabcev_clip_station",
+          "url": "https://www.youtube.com/@ryabcev_clip_station",
+          "last_published_at": 1796597132,
+          "last_video_url": "https://www.youtube.com/shorts/SE0nxA2HFjE",
+          "videos_count": 73,
+          "views_count": 13381
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@thomasbutlerm39360264",
+          "handle": "@thomasbutlerm39360264",
+          "url": "https://www.tiktok.com/@thomasbutlerm39360264",
+          "last_published_at": 1796817336,
+          "last_video_url": "https://www.tiktok.com/@thomasbutlerm39360264/video/7717271595693149462",
+          "videos_count": 73,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@cynthiamyersf070289",
+          "handle": "@cynthiamyersf070289",
+          "url": "https://www.tiktok.com/@cynthiamyersf070289",
+          "last_published_at": 1796815901,
+          "last_video_url": "https://www.tiktok.com/@cynthiamyersf070289/video/7717265446059183382",
+          "videos_count": 72,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@melissahunton354530",
+          "handle": "@melissahunton354530",
+          "url": "https://www.tiktok.com/@melissahunton354530",
+          "last_published_at": 1796818482,
+          "last_video_url": "https://www.tiktok.com/@melissahunton354530/video/7717276501527366934",
+          "videos_count": 72,
+          "views_count": 5
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Denis Ryabcev Шоу",
+          "handle": "@deniska_stream_best",
+          "url": "https://www.youtube.com/@deniska_stream_best",
+          "last_published_at": 1796596584,
+          "last_video_url": "https://www.youtube.com/shorts/XwXSnC4c3YM",
+          "videos_count": 71,
+          "views_count": 16099
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Vibe",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCJTYinMD1TNKQh2sW0GCLzA",
+          "last_published_at": 1796725972,
+          "last_video_url": "https://www.youtube.com/shorts/9xit4BVjqEc",
+          "videos_count": 71,
+          "views_count": 7420
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@thomasmorenobx13261183",
+          "handle": "@thomasmorenobx13261183",
+          "url": "https://www.tiktok.com/@thomasmorenobx13261183",
+          "last_published_at": 1796819774,
+          "last_video_url": "https://www.tiktok.com/@thomasmorenobx13261183/video/7717282092702256406",
+          "videos_count": 70,
+          "views_count": 2
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Стримы",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC17TunByvdjZnP9hFUHvTBg",
+          "last_published_at": 1796724579,
+          "last_video_url": "https://www.youtube.com/shorts/igghz0ydEYo",
+          "videos_count": 69,
+          "views_count": 15101
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Денис Рябцев Fan",
+          "handle": "@denis_epic_cuts",
+          "url": "https://www.youtube.com/@denis_epic_cuts",
+          "last_published_at": 1796597440,
+          "last_video_url": "https://www.youtube.com/shorts/OXs5bK_BEyI",
+          "videos_count": 66,
+          "views_count": 30782
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Denis Ryabcev Cuts",
+          "handle": "@deniska_daily_live",
+          "url": "https://www.youtube.com/@deniska_daily_live",
+          "last_published_at": 1796678287,
+          "last_video_url": "https://www.youtube.com/shorts/oUVxddvLStA",
+          "videos_count": 66,
+          "views_count": 3
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@joshuaharveys8308280",
+          "handle": "@joshuaharveys8308280",
+          "url": "https://www.tiktok.com/@joshuaharveys8308280",
+          "last_published_at": 1796818625,
+          "last_video_url": "https://www.tiktok.com/@joshuaharveys8308280/video/7717277123127381270",
+          "videos_count": 65,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@rachelsmithpb073260",
+          "handle": "@rachelsmithpb073260",
+          "url": "https://www.tiktok.com/@rachelsmithpb073260",
+          "last_published_at": 1796811053,
+          "last_video_url": "https://www.tiktok.com/@rachelsmithpb073260/video/7717244617191738646",
+          "videos_count": 65,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@unairodero5",
+          "handle": "@unairodero5",
+          "url": "https://www.tiktok.com/@unairodero5",
+          "last_published_at": 1796808723,
+          "last_video_url": "https://www.tiktok.com/@unairodero5/video/7717234527659117837",
+          "videos_count": 65,
+          "views_count": 3319
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@matthewjonesg836824",
+          "handle": "@matthewjonesg836824",
+          "url": "https://www.tiktok.com/@matthewjonesg836824",
+          "last_published_at": 1796820533,
+          "last_video_url": "https://www.tiktok.com/@matthewjonesg836824/video/7717285336598007062",
+          "videos_count": 62,
+          "views_count": 8
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@michelleconleybb1395910",
+          "handle": "@michelleconleybb1395910",
+          "url": "https://www.tiktok.com/@michelleconleybb1395910",
+          "last_published_at": 1796813777,
+          "last_video_url": "https://www.tiktok.com/@michelleconleybb1395910/video/7717256305819290902",
+          "videos_count": 61,
+          "views_count": 1806
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@ashleywilliamsp61599188",
+          "handle": "@ashleywilliamsp61599188",
+          "url": "https://www.tiktok.com/@ashleywilliamsp61599188",
+          "last_published_at": 1796819227,
+          "last_video_url": "https://www.tiktok.com/@ashleywilliamsp61599188/video/7717279712145427734",
+          "videos_count": 60,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@priscillacalhocb97105718",
+          "handle": "@priscillacalhocb97105718",
+          "url": "https://www.tiktok.com/@priscillacalhocb97105718",
+          "last_published_at": 1796820391,
+          "last_video_url": "https://www.tiktok.com/@priscillacalhocb97105718/video/7717284718231719190",
+          "videos_count": 60,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Deniska Стримы",
+          "handle": "@ryaba_gaming_cuts",
+          "url": "https://www.youtube.com/@ryaba_gaming_cuts",
+          "last_published_at": 1796680157,
+          "last_video_url": "https://www.youtube.com/shorts/AyvO-CJODh8",
+          "videos_count": 59,
+          "views_count": 33710
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@tracysheltonjk0085586",
+          "handle": "@tracysheltonjk0085586",
+          "url": "https://www.tiktok.com/@tracysheltonjk0085586",
+          "last_published_at": 1796754487,
+          "last_video_url": "https://www.tiktok.com/@tracysheltonjk0085586/video/7717001662468132119",
+          "videos_count": 59,
+          "views_count": 2
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Клипы",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCihLZLylVm5Y3p-CJn8wPsw",
+          "last_published_at": 1796723473,
+          "last_video_url": "https://www.youtube.com/shorts/aG48BtgsWzQ",
+          "videos_count": 58,
+          "views_count": 11628
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@michellemccallvx2849213",
+          "handle": "@michellemccallvx2849213",
+          "url": "https://www.tiktok.com/@michellemccallvx2849213",
+          "last_published_at": 1796815072,
+          "last_video_url": "https://www.tiktok.com/@michellemccallvx2849213/video/7717261858633436419",
+          "videos_count": 57,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@victoriameyern6918441",
+          "handle": "@victoriameyern6918441",
+          "url": "https://www.tiktok.com/@victoriameyern6918441",
+          "last_published_at": 1796815624,
+          "last_video_url": "https://www.tiktok.com/@victoriameyern6918441/video/7717264242000383254",
+          "videos_count": 57,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@crystalwalshgr689907",
+          "handle": "@crystalwalshgr689907",
+          "url": "https://www.tiktok.com/@crystalwalshgr689907",
+          "last_published_at": 1796814440,
+          "last_video_url": "https://www.tiktok.com/@crystalwalshgr689907/video/7717259142817205526",
+          "videos_count": 56,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Денис Рябцев | Нарезки",
+          "handle": "@ryabcev_stream_cuts",
+          "url": "https://www.youtube.com/@ryabcev_stream_cuts",
+          "last_published_at": 1796727359,
+          "last_video_url": "https://www.youtube.com/shorts/Ie6M2srYWEA",
+          "videos_count": 55,
+          "views_count": 3297
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@andrewandersonp3470239",
+          "handle": "@andrewandersonp3470239",
+          "url": "https://www.tiktok.com/@andrewandersonp3470239",
+          "last_published_at": 1796810449,
+          "last_video_url": "https://www.tiktok.com/@andrewandersonp3470239/video/7717242016119180566",
+          "videos_count": 55,
+          "views_count": 1
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@charlenecooperud640864",
+          "handle": "@charlenecooperud640864",
+          "url": "https://www.tiktok.com/@charlenecooperud640864",
+          "last_published_at": 1796821146,
+          "last_video_url": "https://www.tiktok.com/@charlenecooperud640864/video/7717287975238995222",
+          "videos_count": 54,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ряба Движ",
+          "handle": "@den_ryaba_rofls",
+          "url": "https://www.youtube.com/@den_ryaba_rofls",
+          "last_published_at": 1796598491,
+          "last_video_url": "https://www.youtube.com/shorts/5NKBsvs-CK4",
+          "videos_count": 53,
+          "views_count": 22722
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@austinromeroir0175249",
+          "handle": "@austinromeroir0175249",
+          "url": "https://www.tiktok.com/@austinromeroir0175249",
+          "last_published_at": 1796809798,
+          "last_video_url": "https://www.tiktok.com/@austinromeroir0175249/video/7717239144216268054",
+          "videos_count": 52,
+          "views_count": 1
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@deniska_vibes_live",
+          "handle": "@deniska_vibes_live",
+          "url": "https://www.tiktok.com/@deniska_vibes_live",
+          "last_published_at": 1796815762,
+          "last_video_url": "https://www.tiktok.com/@deniska_vibes_live/video/7717264827952942339",
+          "videos_count": 52,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@aropokzeropo",
+          "handle": "@aropokzeropo",
+          "url": "https://www.tiktok.com/@aropokzeropo",
+          "last_published_at": 1796807574,
+          "last_video_url": "https://www.tiktok.com/@aropokzeropo/video/7717229572793715999",
+          "videos_count": 51,
+          "views_count": 6
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@allisondayk389916",
+          "handle": "@allisondayk389916",
+          "url": "https://www.tiktok.com/@allisondayk389916",
+          "last_published_at": 1796813154,
+          "last_video_url": "https://www.tiktok.com/@allisondayk389916/video/7717253612140875030",
+          "videos_count": 50,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@ashleybutleral76989147",
+          "handle": "@ashleybutleral76989147",
+          "url": "https://www.tiktok.com/@ashleybutleral76989147",
+          "last_published_at": 1796812315,
+          "last_video_url": "https://www.tiktok.com/@ashleybutleral76989147/video/7717250034609278230",
+          "videos_count": 50,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Денис Рябцев · Лучшее",
+          "handle": "@den_ryaba_archive",
+          "url": "https://www.youtube.com/@den_ryaba_archive",
+          "last_published_at": 1796595782,
+          "last_video_url": "https://www.youtube.com/shorts/-kbNzo3n0p0",
+          "videos_count": 49,
+          "views_count": 18475
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Deniska Нарезки",
+          "handle": "@denis_ryabcev_cuts2",
+          "url": "https://www.youtube.com/@denis_ryabcev_cuts2",
+          "last_published_at": 1796598174,
+          "last_video_url": "https://www.youtube.com/shorts/foBAVD6nsak",
+          "videos_count": 49,
+          "views_count": 46317
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@dotadva218",
+          "handle": "@dotadva218",
+          "url": "https://www.tiktok.com/@dotadva218",
+          "last_published_at": 1796806386,
+          "last_video_url": "https://www.tiktok.com/@dotadva218/video/7717224503952133406",
+          "videos_count": 49,
+          "views_count": 2
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@jeremymcmillanq918810",
+          "handle": "@jeremymcmillanq918810",
+          "url": "https://www.tiktok.com/@jeremymcmillanq918810",
+          "last_published_at": 1796812933,
+          "last_video_url": "https://www.tiktok.com/@jeremymcmillanq918810/video/7717252696855596310",
+          "videos_count": 49,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ряба Твич",
+          "handle": "@denis_ryabcev_shorts",
+          "url": "https://www.youtube.com/@denis_ryabcev_shorts",
+          "last_published_at": 1796595510,
+          "last_video_url": "https://www.youtube.com/shorts/Et1vOBsQI2k",
+          "videos_count": 48,
+          "views_count": 8572
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба Live",
+          "handle": "@deniska_clips_hub",
+          "url": "https://www.youtube.com/@deniska_clips_hub",
+          "last_published_at": 1796598924,
+          "last_video_url": "https://www.youtube.com/shorts/KxLd9lvZVrY",
+          "videos_count": 48,
+          "views_count": 4
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Denis Ryabcev Hub",
+          "handle": "@deniska_reels_top",
+          "url": "https://www.youtube.com/@deniska_reels_top",
+          "last_published_at": 1796679885,
+          "last_video_url": "https://www.youtube.com/shorts/kPOauaDflYo",
+          "videos_count": 48,
+          "views_count": 4
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@user8278593368309",
+          "handle": "@user8278593368309",
+          "url": "https://www.tiktok.com/@user8278593368309",
+          "last_published_at": 1796809492,
+          "last_video_url": "https://www.tiktok.com/@user8278593368309/video/7717237887137254678",
+          "videos_count": 48,
+          "views_count": 2
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@michaelfrankliwo33777259",
+          "handle": "@michaelfrankliwo33777259",
+          "url": "https://www.tiktok.com/@michaelfrankliwo33777259",
+          "last_published_at": 1796811545,
+          "last_video_url": "https://www.tiktok.com/@michaelfrankliwo33777259/video/7717246713559354646",
+          "videos_count": 47,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@justinbaileyuj701873",
+          "handle": "@justinbaileyuj701873",
+          "url": "https://www.tiktok.com/@justinbaileyuj701873",
+          "last_published_at": 1796811693,
+          "last_video_url": "https://www.tiktok.com/@justinbaileyuj701873/video/7717247367426231574",
+          "videos_count": 45,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Моменты",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCY5gyRG3_y0RjV9uy6Pvz0w",
+          "last_published_at": 1796724280,
+          "last_video_url": "https://www.youtube.com/shorts/TMXSpOa5QPE",
+          "videos_count": 42,
+          "views_count": 8417
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@laurenricewu281953",
+          "handle": "@laurenricewu281953",
+          "url": "https://www.tiktok.com/@laurenricewu281953",
+          "last_published_at": 1796811219,
+          "last_video_url": "https://www.tiktok.com/@laurenricewu281953/video/7717245320064732438",
+          "videos_count": 38,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@jeffreymillertl5058149",
+          "handle": "@jeffreymillertl5058149",
+          "url": "https://www.tiktok.com/@jeffreymillertl5058149",
+          "last_published_at": 1796811382,
+          "last_video_url": "https://www.tiktok.com/@jeffreymillertl5058149/video/7717246013022424342",
+          "videos_count": 37,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@lauralewisr46484288",
+          "handle": "@lauralewisr46484288",
+          "url": "https://www.tiktok.com/@lauralewisr46484288",
+          "last_published_at": 1796804762,
+          "last_video_url": "https://www.tiktok.com/@lauralewisr46484288/video/7717217602942045462",
+          "videos_count": 36,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Denis ryabcev Clips",
+          "handle": "@ryaba_fresh_clips",
+          "url": "https://www.youtube.com/@ryaba_fresh_clips",
+          "last_published_at": 1796597853,
+          "last_video_url": "https://www.youtube.com/shorts/p91CPcDRkIQ",
+          "videos_count": 35,
+          "views_count": 7599
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@patriciagilberti152524",
+          "handle": "@patriciagilberti152524",
+          "url": "https://www.tiktok.com/@patriciagilberti152524",
+          "last_published_at": 1796822412,
+          "last_video_url": "https://www.tiktok.com/@patriciagilberti152524/video/7717293397349813526",
+          "videos_count": 35,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@pemokidag774",
+          "handle": "@pemokidag774",
+          "url": "https://www.tiktok.com/@pemokidag774",
+          "last_published_at": 1796809634,
+          "last_video_url": "https://www.tiktok.com/@pemokidag774/video/7717238473110998294",
+          "videos_count": 32,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@lucasyamassato607",
+          "handle": "@lucasyamassato607",
+          "url": "https://www.tiktok.com/@lucasyamassato607",
+          "last_published_at": 1796823031,
+          "last_video_url": "https://www.tiktok.com/@lucasyamassato607/video/7717296076205591816",
+          "videos_count": 31,
+          "views_count": 120
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@angelagarcias74562976",
+          "handle": "@angelagarcias74562976",
+          "url": "https://www.tiktok.com/@angelagarcias74562976",
+          "last_published_at": 1796824148,
+          "last_video_url": "https://www.tiktok.com/@angelagarcias74562976/video/7717300853392035094",
+          "videos_count": 30,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@carldaviss071217",
+          "handle": "@carldaviss071217",
+          "url": "https://www.tiktok.com/@carldaviss071217",
+          "last_published_at": 1796808870,
+          "last_video_url": "https://www.tiktok.com/@carldaviss071217/video/7717235209631960342",
+          "videos_count": 30,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Deniska Шоу",
+          "handle": "@ryaba_cuts_daily",
+          "url": "https://www.youtube.com/@ryaba_cuts_daily",
+          "last_published_at": 1796679163,
+          "last_video_url": "https://www.youtube.com/shorts/bfWXqDX3WmU",
+          "videos_count": 29,
+          "views_count": 5309
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Deniska Hub",
+          "handle": "@denis_ryabcev_extra",
+          "url": "https://www.youtube.com/@denis_ryabcev_extra",
+          "last_published_at": 1796600336,
+          "last_video_url": "https://www.youtube.com/shorts/_a0whZY9h34",
+          "videos_count": 28,
+          "views_count": 14471
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@user1185002629934",
+          "handle": "@user1185002629934",
+          "url": "https://www.tiktok.com/@user1185002629934",
+          "last_published_at": 1796822274,
+          "last_video_url": "https://www.tiktok.com/@user1185002629934/video/7717292814538771713",
+          "videos_count": 27,
+          "views_count": 2127
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ряба Нарезчик",
+          "handle": "@denis_live_moments",
+          "url": "https://www.youtube.com/@denis_live_moments",
+          "last_published_at": 1796679450,
+          "last_video_url": "https://www.youtube.com/shorts/CERZl-5NEIk",
+          "videos_count": 26,
+          "views_count": 10667
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Hub",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCUzIBSQb4xDSxqU0ZHUznwg",
+          "last_published_at": 1796600114,
+          "last_video_url": "https://www.youtube.com/shorts/8x9KNxTgV9I",
+          "videos_count": 23,
+          "views_count": 4900
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Эфир",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCOqLnWqxP-3Q3xq71Q-YXGw",
+          "last_published_at": 1796599391,
+          "last_video_url": "https://www.youtube.com/shorts/6psNs6pVDCU",
+          "videos_count": 22,
+          "views_count": 1359
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | TV",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCh31hyIH5llp3z2WxYVCZZA",
+          "last_published_at": 1796599817,
+          "last_video_url": "https://www.youtube.com/shorts/lXkdrtN328s",
+          "videos_count": 21,
+          "views_count": 1118
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ден Ряба | Хайлайты",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC5bvTzvi-z6aBbTYuu7W6Rg",
+          "last_published_at": 1796722750,
+          "last_video_url": "https://www.youtube.com/shorts/WwSourVD4ZI",
+          "videos_count": 6,
+          "views_count": 2772
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ряба Live",
+          "handle": "@den_ryaba_full",
+          "url": "https://www.youtube.com/@den_ryaba_full",
+          "last_published_at": 1796599220,
+          "last_video_url": "https://www.youtube.com/shorts/iAe0xHPbvgs",
+          "videos_count": 5,
+          "views_count": 0
+        }
+      ]
+    },
+    {
+      "id": 3347,
+      "slug": "ysakiiigod",
+      "name": "ysakiiigod",
+      "accounts_count": 6,
+      "videos_total": 232,
+      "views_total": 42151,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 1,
+          "videos": 41,
+          "views": 42117
+        },
+        "tiktok": {
+          "accounts": 5,
+          "videos": 191,
+          "views": 34
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "tiktok",
+          "display_name": "ysakiiigod | CS2 Нарезки",
+          "handle": "@ysakiii_cs2_clips",
+          "url": "https://www.tiktok.com/@ysakiii_cs2_clips",
+          "last_published_at": 1796824267,
+          "last_video_url": "https://www.tiktok.com/@ysakiii_cs2_clips/video/7717301388413259030",
+          "videos_count": 42,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ysakiiigod | Моменты",
+          "handle": "@ysakiiigod_moments",
+          "url": "https://www.tiktok.com/@ysakiiigod_moments",
+          "last_published_at": 1796824399,
+          "last_video_url": "https://www.tiktok.com/@ysakiiigod_moments/video/7717301946280856835",
+          "videos_count": 42,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "ysakiiigod | Эпичные моменты",
+          "handle": "@ysakiiigod_moments",
+          "url": "https://www.youtube.com/@ysakiiigod_moments",
+          "last_published_at": 1796571907,
+          "last_video_url": "https://www.youtube.com/shorts/lB0ylWehoXc",
+          "videos_count": 41,
+          "views_count": 42117
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "YSK | Хайлайты CS2",
+          "handle": "@ysak_highlights_cs",
+          "url": "https://www.tiktok.com/@ysak_highlights_cs",
+          "last_published_at": 1796824541,
+          "last_video_url": "https://www.tiktok.com/@ysak_highlights_cs/video/7717302552643276034",
+          "videos_count": 38,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ysakiiigod | Лучшее",
+          "handle": "@wh6b0p33aubl",
+          "url": "https://www.tiktok.com/@wh6b0p33aubl",
+          "last_published_at": 1796327065,
+          "last_video_url": "https://www.tiktok.com/@wh6b0p33aubl/video/7715165919630134549",
+          "videos_count": 35,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ysakiiigod | Стрим Вайб",
+          "handle": "@3i5ep0r17z9e3w0jq8",
+          "url": "https://www.tiktok.com/@3i5ep0r17z9e3w0jq8",
+          "last_published_at": 1796326899,
+          "last_video_url": "https://www.tiktok.com/@3i5ep0r17z9e3w0jq8/video/7715164537766497556",
+          "videos_count": 34,
+          "views_count": 34
+        }
+      ]
+    },
+    {
+      "id": 3355,
+      "slug": "suugaarr",
+      "name": "suugaarr",
+      "accounts_count": 6,
+      "videos_total": 154,
+      "views_total": 23206,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "tiktok": {
+          "accounts": 6,
+          "videos": 154,
+          "views": 23206
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | CS2 Нарезки",
+          "handle": "@ssugaaaar_cs2_clips",
+          "url": "https://www.tiktok.com/@ssugaaaar_cs2_clips",
+          "last_published_at": 1796825437,
+          "last_video_url": "https://www.tiktok.com/@ssugaaaar_cs2_clips/video/7717306383963540758",
+          "videos_count": 28,
+          "views_count": 10169
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | Лучшее",
+          "handle": "@ssugaaaar_cs2_best",
+          "url": "https://www.tiktok.com/@ssugaaaar_cs2_best",
+          "last_published_at": 1796826091,
+          "last_video_url": "https://www.tiktok.com/@ssugaaaar_cs2_best/video/7717309190577900822",
+          "videos_count": 27,
+          "views_count": 1423
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | Моменты",
+          "handle": "@ssugaaaar_moments",
+          "url": "https://www.tiktok.com/@ssugaaaar_moments",
+          "last_published_at": 1796825570,
+          "last_video_url": "https://www.tiktok.com/@ssugaaaar_moments/video/7717306953025735958",
+          "videos_count": 27,
+          "views_count": 2351
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | Стрим Вайб",
+          "handle": "@ssugaaaar_stream_vibe",
+          "url": "https://www.tiktok.com/@ssugaaaar_stream_vibe",
+          "last_published_at": 1796825819,
+          "last_video_url": "https://www.tiktok.com/@ssugaaaar_stream_vibe/video/7717308036615851284",
+          "videos_count": 27,
+          "views_count": 2007
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | Daily CS2",
+          "handle": "@ssugaaaar_daily",
+          "url": "https://www.tiktok.com/@ssugaaaar_daily",
+          "last_published_at": 1796825961,
+          "last_video_url": "https://www.tiktok.com/@ssugaaaar_daily/video/7717308655401454869",
+          "videos_count": 25,
+          "views_count": 1535
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "ssugaaaar | Хайлайты CS2",
+          "handle": "@mutual.subscriptio94",
+          "url": "https://www.tiktok.com/@mutual.subscriptio94",
+          "last_published_at": 1796416902,
+          "last_video_url": "https://www.tiktok.com/@mutual.subscriptio94/video/7715551727205895446",
+          "videos_count": 20,
+          "views_count": 5721
+        }
+      ]
+    },
+    {
+      "id": 3344,
+      "slug": "alex_az",
+      "name": "Alex_az",
+      "accounts_count": 5,
+      "videos_total": 67,
+      "views_total": 116,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "tiktok": {
+          "accounts": 5,
+          "videos": 67,
+          "views": 116
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "tiktok",
+          "display_name": "@jenniferolivernm0458286",
+          "handle": "@jenniferolivernm0458286",
+          "url": "https://www.tiktok.com/@jenniferolivernm0458286",
+          "last_published_at": 1791819018,
+          "last_video_url": "https://www.tiktok.com/@jenniferolivernm0458286/video/7695803889525820694",
+          "videos_count": 14,
+          "views_count": 116
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@kelseymartinj474132",
+          "handle": "@kelseymartinj474132",
+          "url": "https://www.tiktok.com/@kelseymartinj474132",
+          "last_published_at": 1791795160,
+          "last_video_url": "https://www.tiktok.com/@kelseymartinj474132/video/7695701442132299011",
+          "videos_count": 14,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@stephanierosehw0496064",
+          "handle": "@stephanierosehw0496064",
+          "url": "https://www.tiktok.com/@stephanierosehw0496064",
+          "last_published_at": 1791795140,
+          "last_video_url": "https://www.tiktok.com/@stephanierosehw0496064/video/7695701330114972950",
+          "videos_count": 14,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@kevinsmithu01950313",
+          "handle": "@kevinsmithu01950313",
+          "url": "https://www.tiktok.com/@kevinsmithu01950313",
+          "last_published_at": 1791795255,
+          "last_video_url": "https://www.tiktok.com/@kevinsmithu01950313/video/7695659331773091094",
+          "videos_count": 13,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@heatherharriso53110102",
+          "handle": "@heatherharriso53110102",
+          "url": "https://www.tiktok.com/@heatherharriso53110102",
+          "last_published_at": 1791819028,
+          "last_video_url": "https://www.tiktok.com/@heatherharriso53110102/video/7695803948858494230",
+          "videos_count": 12,
+          "views_count": 0
+        }
+      ]
+    },
+    {
+      "id": 3471,
+      "slug": "denb1tmt",
+      "name": "denb1tmt",
+      "accounts_count": 7,
+      "videos_total": 59,
+      "views_total": 13671,
+      "archived_videos": 1,
+      "by_platform": {
+        "youtube": {
+          "accounts": 5,
+          "videos": 43,
+          "views": 13669
+        },
+        "tiktok": {
+          "accounts": 2,
+          "videos": 15,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 1,
+          "views": 2
+        }
+      },
+      "accounts": [
+        {
+          "platform": "youtube",
+          "display_name": "Алекс | av_zh",
+          "handle": "@alex_av_zh",
+          "url": "https://www.youtube.com/@alex_av_zh",
+          "last_published_at": 1796760767,
+          "last_video_url": "https://www.youtube.com/shorts/NQWshOWR5-s",
+          "videos_count": 18,
+          "views_count": 520
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@ilbasti0",
+          "handle": "@ilbasti0",
+          "url": "https://www.tiktok.com/@ilbasti0",
+          "last_published_at": 1796828698,
+          "last_video_url": "https://www.tiktok.com/@ilbasti0/video/7717320368003861773",
+          "videos_count": 12,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC9R1v0aYCBvAXNApVjyPesg",
+          "last_published_at": 1796761490,
+          "last_video_url": "https://www.youtube.com/shorts/RXidsCfFhRQ",
+          "videos_count": 11,
+          "views_count": 4485
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC67ofzd3Qv3eqD4p5-T5HIA",
+          "last_published_at": 1796761663,
+          "last_video_url": "https://www.youtube.com/shorts/8aMXcpnRx0g",
+          "videos_count": 10,
+          "views_count": 6035
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "@alex245e",
+          "handle": "@alex245e",
+          "url": "https://www.tiktok.com/@alex245e",
+          "last_published_at": 1796829305,
+          "last_video_url": "https://www.tiktok.com/@alex245e/video/7717323011761786134",
+          "videos_count": 3,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Алекс Рядом | Стримы",
+          "handle": "@alex_ryadom_streams",
+          "url": "https://www.youtube.com/@alex_ryadom_streams",
+          "last_published_at": 1796761329,
+          "last_video_url": "https://www.youtube.com/shorts/VF3ja_TXP4Y",
+          "videos_count": 2,
+          "views_count": 854
+        },
+        {
+          "platform": "youtube",
+          "display_name": "av_zh хайлайты",
+          "handle": "@av_zh_highlights",
+          "url": "https://www.youtube.com/@av_zh_highlights",
+          "last_published_at": 1796761026,
+          "last_video_url": "https://www.youtube.com/shorts/l_Eu9BwoTOU",
+          "videos_count": 2,
+          "views_count": 1775
+        }
+      ]
+    },
+    {
+      "id": 3472,
+      "slug": "timofey_chistyakov",
+      "name": "timofey_chistyakov",
+      "accounts_count": 5,
+      "videos_total": 51,
+      "views_total": 20778,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 5,
+          "videos": 51,
+          "views": 20778
+        },
+        "tiktok": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC2fH6gc3rJjgtvX7W6nVbSQ",
+          "last_published_at": 1796761812,
+          "last_video_url": "https://www.youtube.com/shorts/f3RbnvHPIZA",
+          "videos_count": 11,
+          "views_count": 6758
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCPJVyApWxhyPr-1Jj6zlB9w",
+          "last_published_at": 1796674779,
+          "last_video_url": "https://www.youtube.com/shorts/T97yrb9d1mo",
+          "videos_count": 10,
+          "views_count": 3735
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCNvqhIwGMY_4_sxvqDVSnUg",
+          "last_published_at": 1796674932,
+          "last_video_url": "https://www.youtube.com/shorts/jfqjt_OWVx8",
+          "videos_count": 10,
+          "views_count": 3799
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCl9nEtiqHnbjSOIqm-AceuQ",
+          "last_published_at": 1796675094,
+          "last_video_url": "https://www.youtube.com/shorts/mFKRqD-DeDE",
+          "videos_count": 10,
+          "views_count": 3184
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCSXMRml7PGs9Ioe7qeSCjDQ",
+          "last_published_at": 1796675243,
+          "last_video_url": "https://www.youtube.com/shorts/0yX9QsaBwkM",
+          "videos_count": 10,
+          "views_count": 3302
+        }
+      ]
+    },
+    {
+      "id": 3470,
+      "slug": "riskilegend",
+      "name": "RiskiLegend",
+      "accounts_count": 4,
+      "videos_total": 27,
+      "views_total": 9881,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 4,
+          "videos": 27,
+          "views": 9881
+        },
+        "tiktok": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCiOkbYMy5KqyF5rzYPFmMBw",
+          "last_published_at": 1796573008,
+          "last_video_url": "https://www.youtube.com/shorts/kghc88Q4_GE",
+          "videos_count": 9,
+          "views_count": 6265
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCHesQWy0jXGVCr4E9fbYnwg",
+          "last_published_at": 1796573165,
+          "last_video_url": "https://www.youtube.com/shorts/0uwTLCHj168",
+          "videos_count": 8,
+          "views_count": 2328
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCNiX3TLs8YN73soqKwMO7FA",
+          "last_published_at": 1796573373,
+          "last_video_url": "https://www.youtube.com/shorts/_AmEhZakqno",
+          "videos_count": 8,
+          "views_count": 1288
+        },
+        {
+          "platform": "youtube",
+          "display_name": "YouTube канал",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UC_rqBptgNKnHRUADYH3y-og",
+          "last_published_at": 1796418646,
+          "last_video_url": "https://www.youtube.com/shorts/FyzVYnTuJ9E",
+          "videos_count": 2,
+          "views_count": 0
+        }
+      ]
+    },
+    {
+      "id": 3444,
+      "slug": "ysakiiigod-ne-ks2",
+      "name": "ysakiiigod (не кс2)",
+      "accounts_count": 6,
+      "videos_total": 1,
+      "views_total": 0,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 3,
+          "videos": 1,
+          "views": 0
+        },
+        "tiktok": {
+          "accounts": 3,
+          "videos": 0,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": [
+        {
+          "platform": "youtube",
+          "display_name": "Amelia White",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCZY1S94WKGYJnFX3-bkvOFg",
+          "last_published_at": 1795188696,
+          "last_video_url": "https://www.youtube.com/shorts/lQlc6LEwoGU",
+          "videos_count": 1,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Isabella Rivera",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UChHcQQb7mQnjErYAwNSStpg",
+          "last_published_at": 0,
+          "last_video_url": "",
+          "videos_count": 0,
+          "views_count": 0
+        },
+        {
+          "platform": "youtube",
+          "display_name": "Ruby Thompson",
+          "handle": "",
+          "url": "https://www.youtube.com/channel/UCHIY7jyi6v8lEgaCfO8D42A",
+          "last_published_at": 0,
+          "last_video_url": "",
+          "videos_count": 0,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "emily_robinson40932",
+          "handle": "@emily_robinson40932",
+          "url": "https://www.tiktok.com/@emily_robinson40932",
+          "last_published_at": 0,
+          "last_video_url": "",
+          "videos_count": 0,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "pet.udder8122238",
+          "handle": "@pet.udder8122238",
+          "url": "https://www.tiktok.com/@pet.udder8122238",
+          "last_published_at": 0,
+          "last_video_url": "",
+          "videos_count": 0,
+          "views_count": 0
+        },
+        {
+          "platform": "tiktok",
+          "display_name": "police.musky36637",
+          "handle": "@police.musky36637",
+          "url": "https://www.tiktok.com/@police.musky36637",
+          "last_published_at": 0,
+          "last_video_url": "",
+          "videos_count": 0,
+          "views_count": 0
+        }
+      ]
+    },
+    {
+      "id": 3455,
+      "slug": "akkaunty-f",
+      "name": "Аккаунты Ф",
+      "accounts_count": 0,
+      "videos_total": 0,
+      "views_total": 0,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "tiktok": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": []
+    },
+    {
+      "id": 3469,
+      "slug": "novye-kanaly",
+      "name": "Новые каналы",
+      "accounts_count": 0,
+      "videos_total": 0,
+      "views_total": 0,
+      "archived_videos": 0,
+      "by_platform": {
+        "youtube": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "tiktok": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        },
+        "instagram": {
+          "accounts": 0,
+          "videos": 0,
+          "views": 0
+        }
+      },
+      "accounts": []
+    }
+  ]
+}
